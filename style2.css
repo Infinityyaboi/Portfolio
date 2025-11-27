@@ -1,0 +1,24 @@
+h1{
+
+    font-family: Verdana;
+    display: flex;
+    justify-content: center;
+    color:gold;
+    background-color:darkred;
+    padding: 15px;
+    margin: 0px
+}
+
+.thing{
+    display: flex;
+    background-color:crimson;
+    gap: 190px;
+    img{
+          width: 1000px;
+          height: auto;
+    }
+    button{
+        color:goldenrod;
+        background-color:maroon;
+    }
+}

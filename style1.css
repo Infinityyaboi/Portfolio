@@ -1,0 +1,40 @@
+h1{
+    text-align:center;
+    background-color: #3f3dcc;
+    color: gold;
+    padding: 5px;
+    margin: 0px;
+    font-family: Verdana;
+}
+
+h2{
+    text-align:center;
+    background-color: #6c6adb;
+    color: gold;
+    padding: 5px;
+    margin: 0px;
+    font-family: Verdana;
+}
+
+prof{
+    font-family: Tahoma;
+    display: grid;
+    background-color:darkslategrey;
+    padding: 5px;
+    color:darkgoldenrod
+}
+
+button{
+    color:#3f3dcc;
+    background: gold;
+    font-family: Verdana;
+    font-weight: bold;
+}
+
+good{
+    text-align: center;
+    background-color:darkred;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
